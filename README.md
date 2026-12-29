@@ -1,17 +1,39 @@
 # FaceMapping Standalone
 
-FaceMapping Standalone is an Android research app for acquiring depth and colour data with a first-generation Kinect. It displays a live point cloud and saves captures for later analysis.
+FaceMapping Standalone connects a first-generation Kinect directly to an Android phone for rock-face mapping. It displays a live colour 3D point cloud and saves depth and RGB captures for later analysis. After a capture, the app can display plane patches by joint set, an orientation summary, and a stereonet.
 
-## Installation
+[**Download the Android APK**](https://github.com/ahmadmehri/FaceMapping-Standalone/releases/download/v1.0.0-rc17-public.1/FaceMapping-Standalone-1.0.0-rc17-public.1.apk) · [Release notes, checksums, and third-party materials](https://github.com/ahmadmehri/FaceMapping-Standalone/releases/tag/v1.0.0-rc17-public.1)
 
-1. Download the APK from the repository's **Releases** page and open it on your phone.
-2. Connect a Kinect v1 through a powered Kinect USB adapter and a USB host (OTG) adapter.
-3. Open FaceMapping Standalone, grant USB access when prompted, and select **Start Kinect**.
+## Field setup
 
-The APK targets ARM64 Android 8.0 or later. The study used an Xbox 360 Kinect v1 (model 1414). The packaged numerical libraries were built with 4 KB memory page alignment.
+<table>
+<tr>
+<td align="center" width="50%">
+<a href="images/outcrop-field-setup.webp"><img src="images/outcrop-field-setup.webp" alt="Tripod-mounted Kinect and Android phone facing a rock outcrop" width="315"></a><br>
+Kinect and smartphone at a natural outcrop
+</td>
+<td align="center" width="50%">
+<a href="images/phone-cloud-view.jpg"><img src="images/phone-cloud-view.jpg" alt="Phone mounted below the Kinect showing a colour-coded point cloud and joint-set table" width="315"></a><br>
+Joint-set results displayed on the phone
+</td>
+</tr>
+</table>
 
-## Research context
+## Get started
 
-The app was developed for the study *Laboratory and field evaluation of a low-cost depth camera for real-time rock-face mapping*. It supported live acquisition in the field. The study evaluated the saved captures using offline plane and joint-set extraction against reference models.
+You need an ARM64 phone running Android 8.0 or later, a USB host (OTG) adapter, and a Kinect v1 with its own 12 V power supply. The study used an Xbox 360 Kinect v1 (model 1414). The bundled numerical libraries use 4 KB memory-page alignment.
 
-Use the version-specific release URL to cite the app. The release also contains third-party notices and materials for the bundled libraries.
+1. Open the downloaded APK on your phone and install it.
+2. Power the Kinect and connect it to the unlocked phone through the USB host adapter. Open the app, tap **Start Kinect**, grant USB access, and wait for the warm-up.
+3. Frame the surface in **Cloud**, **Photo**, or **Depth** view. Tap **Capture** and use **Save capture** to keep the result. For an averaged depth capture, enable **Accumulation** in the capture settings and keep the sensor still.
+4. Open **Captures → Export** to save a ZIP containing depth and colour data, point clouds, and analysis results.
+
+## How the app was used in the study
+
+The study *Laboratory and field evaluation of a low-cost depth camera for real-time rock-face mapping* used the app for live acquisition at a laboratory wall, a natural outcrop, and a blasted underground face. Plane and joint-set extraction were evaluated offline against reference models. On-device dip and dip direction depend on the phone’s mounting and heading.
+
+[![Outcrop reference model, plane patches coloured by joint set, and a lower-hemisphere stereonet](images/outcrop-reference-analysis.jpg)](images/outcrop-reference-analysis.jpg)
+
+*Outcrop reference analysis showing the reference model, patches from discontinuity set extraction (DSE), and the corresponding stereonet.*
+
+For a citation or Data availability statement, use the [version-specific release link](https://github.com/ahmadmehri/FaceMapping-Standalone/releases/tag/v1.0.0-rc17-public.1).
