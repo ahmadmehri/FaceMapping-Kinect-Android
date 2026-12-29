@@ -2,7 +2,7 @@
 
 FaceMapping Standalone connects a first-generation Kinect directly to an Android phone for rock-face mapping. It displays a live colour 3D point cloud and saves depth and RGB captures for later analysis. After a capture, the app can display plane patches by joint set, an orientation summary, and a stereonet.
 
-[**Download the Android APK**](https://github.com/ahmadmehri/FaceMapping-Standalone/releases/download/v1.0.0-rc17-public.1/FaceMapping-Standalone-1.0.0-rc17-public.1.apk) · [Release notes, checksums, and third-party materials](https://github.com/ahmadmehri/FaceMapping-Standalone/releases/tag/v1.0.0-rc17-public.1)
+[**Download the Android APK**](https://github.com/ahmadmehri/FaceMapping-Kinect-Android/releases/download/v1.0.0-rc17-public.1/FaceMapping-Standalone-1.0.0-rc17-public.1.apk) · [Release notes, checksums, and third-party materials](https://github.com/ahmadmehri/FaceMapping-Kinect-Android/releases/tag/v1.0.0-rc17-public.1)
 
 ## Field setup
 
@@ -36,4 +36,4 @@ The study *Laboratory and field evaluation of a low-cost depth camera for real-t
 
 *Outcrop reference analysis showing the reference model, patches from discontinuity set extraction (DSE), and the corresponding stereonet.*
 
-For a citation or Data availability statement, use the [version-specific release link](https://github.com/ahmadmehri/FaceMapping-Standalone/releases/tag/v1.0.0-rc17-public.1).
+For a citation or Data availability statement, use the [version-specific release link](https://github.com/ahmadmehri/FaceMapping-Kinect-Android/releases/tag/v1.0.0-rc17-public.1).
