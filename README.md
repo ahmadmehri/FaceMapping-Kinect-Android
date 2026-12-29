@@ -4,6 +4,8 @@ FaceMapping Standalone connects a first-generation Kinect directly to an Android
 
 [**Download the Android APK**](https://github.com/ahmadmehri/FaceMapping-Kinect-Android/releases/download/v1.0.0-rc17-public.1/FaceMapping-Standalone-1.0.0-rc17-public.1.apk) · [Release notes and APK checksum](https://github.com/ahmadmehri/FaceMapping-Kinect-Android/releases/tag/v1.0.0-rc17-public.1)
 
+For a Windows PC setup, see [FaceMapping Desktop](https://github.com/ahmadmehri/FaceMapping-Kinect-Desktop).
+
 ## Field setup
 
 <table>
